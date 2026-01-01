@@ -8,7 +8,7 @@ body {
 header {
   position: relative;
   height: 100vh;
-  background: url("Image/bg.gif") center / cover no-repeat;
+  background: url("image/bg.gif") center / cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
